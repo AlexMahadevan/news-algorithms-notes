@@ -2,7 +2,7 @@
 
 <p>This is the beginning of the Knight Center for Journalism in the Americas course "News Algorithms: The Impact of Automation and AI on Journalism".</p>
 
-### Algorithms in news production
+### TEST
 
 <p>What do we use algorithms for in the news business?</p>
 
